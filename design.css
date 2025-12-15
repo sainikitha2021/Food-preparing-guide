@@ -1,0 +1,391 @@
+:root{
+    --red:rgb(247, 2, 14);
+}
+
+
+
+
+
+
+
+*{
+    margin: 0; padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    text-transform: capitalize;
+    transition: .2s linear;
+ }
+ html{
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+    overflow-x: hidden;
+ }
+ section{
+   padding: 2rem 9%;
+ }
+ .heading{
+  text-align: center;
+  font-size: 4rem;
+  color: #333;
+  padding: 1rem;
+  margin: 2rem 0;
+  background: rgba(255, 51, 153, .05);
+ }
+ .heading span{
+  color: var(--red);
+ }
+ .btn{
+  display: inline-block;
+  margin-top: 1rem;
+  border-radius: 5rem;
+  background: #333;
+  color: #fff;
+  padding: .9rem 3.5rem;
+  cursor: pointer;
+  font-size: 1.7rem;
+ }
+ .btn:hover{
+  background: var(--red);
+ }
+ header{
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    background: #fff;
+    padding: 2rem 9%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 1000;
+    box-shadow: 0 .5rem 1rem rgb(0,0,0, .1);
+ }
+ header .logo{
+   font-size: 3rem;
+   color: #333;
+   font-weight: bolder;
+ }
+ header .logo span{
+   color: var(--red);
+ }
+ header .navbar a{
+   font-size: 2rem;
+   padding: 0 1.5rem;
+   color: #666;
+ }
+ header .navbar a:hover{
+   color: var(--red);
+ }
+ header .icons a{
+   font-size: 3rem;
+   color: #333;
+   margin-left: 1.5rem;
+ }
+ header .icons a:hover{
+   color: var(--red);
+ }
+ header #toggler{
+   display: none;
+ }
+ header .fa-bars{
+   font-size: 3rem;
+   color: #333;
+   border-radius: .5rem;
+   padding: .5rem 1.5rem;
+   cursor: pointer;
+   border: .1rem solid rgba(0, 0, .3);
+ }
+ .Home{
+   display: flex;
+   align-items: center;
+   min-height: 100vh;
+   background: url(background\ image.jpg)no-repeat;
+   background-size: cover;
+   background-position: center;
+ }
+ .Home .content{
+  max-width: 50rem;
+ }
+ .Home .content h3{
+  font-size: 6rem;
+  color: #333;
+ }
+ .Home .content span{
+   font-size: 3.5rem;
+   color: var(--red);
+   padding: 1rem 0;
+   line-height: 1.5;
+ }
+ .Home .content p{
+  font-size: 1.5rem;
+  color: #2c2b2b;
+  padding: 1rem 0;
+  line-height: 1.5;
+ }
+ .About .row{
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  padding: 2rem 0;
+  padding-bottom: 3rem;
+ }
+ .About .row .video-container{
+  flex: 1 40rem;
+  position: relative;
+ }
+ .About .row .video-container video{
+  width: 100%;
+  border: 1.5rem solid #fff;
+  border-radius: .5rem;
+  box-shadow: 0.5rem 1rem rgb(0,0,0, .1);
+  height: 100%;
+  object-fit: cover;
+ }
+ .About .row .video-container h3{
+  position: absolute;
+  top: 50%; 
+  transform: translateY(-50%);
+  font-size: 3rem;
+  background: #fff;
+  width: 100%;
+  padding: 1rem 2rem;
+  text-align: center;
+  mix-blend-mode: screen;
+ }
+ .About .row .content {
+    flex: 1 1 40rem;
+}
+.About .row .content h3{
+  font-size: 3rem;
+  color: #333;
+}
+.About .row .content p{
+  font-size: 1.5rem;
+  color: #999;
+  padding: .5rem 0;
+  padding-top: 1rem;
+  line-height: 1.5;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+}
+
+.recipes {
+  padding: 2rem 9%;
+}
+
+.heading {
+  text-align: center;
+  font-size: 3.5rem;
+  color: #333;
+  margin-bottom: 2rem;
+}
+
+.heading span {
+  color: var(--red);
+}
+
+.recipe-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+
+.recipe-card {
+  background: #fff;
+  border-radius: 1rem;
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+  text-align: center;
+  padding: 1rem;
+  transition: transform 0.3s;
+  cursor: pointer;
+}
+
+.recipe-card:hover {
+  transform: scale(1.05);
+}
+
+.recipe-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+
+.recipe-card h3 {
+  font-size: 2rem;
+  margin: 1rem 0;
+}
+
+.like-btn {
+  background: transparent;
+  border: none;
+  color: var(--red);
+  font-size: 1.6rem;
+  cursor: pointer;
+}
+
+.like-btn i {
+  margin-right: 0.5rem;
+}
+
+.recipe-detail {
+  display: none;
+  padding: 2rem;
+  border: 1px solid #eee;
+  border-radius: 1rem;
+  background: #fff0f0;
+}
+
+.recipe-detail h2 {
+  font-size: 2.5rem;
+  color: var(--red);
+}
+
+.recipe-detail p {
+  font-size: 1.6rem;
+  margin-top: 1rem;
+  line-height: 1.6;
+}
+
+.btn {
+  background: var(--red);
+  color: #fff;
+  padding: 1rem 2rem;
+  font-size: 1.6rem;
+  border-radius: 3rem;
+  margin-top: 2rem;
+  cursor: pointer;
+  border: none;
+}
+
+.wishlist {
+  margin-top: 4rem;
+  padding: 2rem;
+  border-top: 1px solid #ddd;
+}
+
+.wishlist h2 {
+  font-size: 2.2rem;
+  color: var(--red);
+}
+
+.wishlist ul {
+  font-size: 1.6rem;
+  padding-left: 1rem;
+  margin-top: 1rem;
+  color: #333;
+}
+
+@media (max-width: 768px) {
+  .recipe-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+.Review .box-container{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+.Review .box-container .box{
+  flex: 1 1 30rem;
+  box-shadow: 0 .5rem 1.5rem rgba(0, 0, 0, .1);
+  border-radius: .5rem;
+  padding: 3rem 2rem;
+  position: relative;
+  border: .1rem solid rgba(0, 0, 0, .1);
+}
+.Review .box-container .box .fa-quote-right{
+  position: absolute;
+  bottom: 3rem; right: 3rem;
+  font-size: 6rem;
+  color: #eee;
+
+}
+.Review .box-container .box .stars i{
+  color: var(--red);
+  font-size: 2rem;
+}
+.Review .box-container .box p{
+  color: #999;
+  font-size: 1.5rem;
+  line-height: 1.5rem;
+  padding-top: 2rem;
+}
+.Review .box-container .box  .user{
+  display: flex;
+  align-items: center;
+  padding-top: 2rem;
+}
+.Review .box-container .box .user img{
+  height: 6rem;
+  width: 6rem;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 1rem;
+}
+.Review .box-container .box .user h3{
+  font-size: 2rem;
+  color: #333;
+}
+.Review .box-container .box .user span{
+  font-size: 1.5rem;
+  color: #999;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ @media(max-width:991px){
+   html{
+      font-size:2rem;
+   }
+   header{
+      padding: 2rem;
+   }
+ }
+ @media(max-width:768px){
+   header .fa-bars{
+      display: block;
+   }
+   header .navbar{
+      position: absolute;
+      top: 100%; left: 0; right: 0;
+      background: #fff;
+      border-top: .1rem solid rgba(0, 0, .1);
+      clip-path: polygon(0 0,100% 0, 100% 0,0 0);
+   }
+   header .navbar a{
+      margin: 1.5rem;
+      padding: 1.5rem;
+      background: #fff;
+      border: .1rem solid rgba(0, 0, .1);
+      display: block;
+   }
+ }

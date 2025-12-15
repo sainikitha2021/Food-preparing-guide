@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food making</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="design.css">
+</head>
+<body>
+    <header>
+        <input type="checkbox" name="" id="toggler">
+        <label for="toggler" class="fas fa-bars"></label>
+
+        <a href="#" class="logo">Food Preparing Guide<span>.</span></a>
+        <nav class="navbar">
+            <a href="#Home">Home</a>
+            <a href="#About">About</a>
+            <a href="#Recepies">Recipes</a>
+            <a href="#Review">Review</a>
+
+        </nav>
+        <div class="icons">
+            <a href="#" class="fas fa-heart"></a>
+            <a href="#" class="fas fa-user"></a>
+        </div>
+    </header>
+    <section class="Home" id="Home">
+        <div class="content">
+            <h3>Food Recipes</h3>
+            <span>Home food healthy food</span>
+            <p>Great meals begin with simple steps-let's cook with heart and serve with joy,<br>
+                "Cooking is not just about recipes, it's about love, patience, and creating memories one dish at a
+                time. this guide is your trusted companion from chooping the first onion to serving the final masterpiece
+                making your kitchen a place of confidence, creativity, and joy."
+            </p>
+            <a href="#" class="btn">view now</a>
+        </div>
+    </section>
+    <section class="About" id="About">
+        <h1 class="heading"><span>About</span>Us</h1>
+        <div class="row">
+            <div class="video-container">
+                <video src="about video.mp4" loop autoplay muted></video>
+                <h3>Best Recipes</h3>
+            </div>
+             <div class="content">
+                <h3>Why choose us?</h3>
+                <p>No chef hat? No problem!
+                   We’re here to turn your kitchen into a comfort zone. From boiling water to biryani,
+                   our food guide helps you learn the basics and beyond — all in easy steps. Start small, 
+                   cook smart, eat happy!
+                </p>
+                <p>No fancy tools or expert skills needed — just your interest and a little time.
+                   We break down every recipe into easy steps so you never feel lost. 
+                   Whether it’s a quick snack, a comfort meal, or a dish to impress,
+                    you’ll find everything here. Ready to explore the magic of cooking? Let’s get started!
+                </p>
+                <a href="#" class="btn">Learn more</a>
+             </div>
+        </div>
+    </section>
+
+
+  <section class="Recipes" id="Recipes">
+    <h1 class="heading"><span>Our</span> Recipes</h1>
+
+    <div class="recipe-grid" id="recipeGrid">
+      <!-- 6 rows × 4 columns = 24 items -->
+      <!-- Loop through image1.1 to image6.6 skipping missing ones -->
+
+      <!-- Images from image1.1 to image6.6 -->
+      <!-- Update images based on your file availability -->
+
+      <!-- Use nested loops idea to generate -->
+      <!-- We'll do 6 rows (i=1 to 6), and 4 columns (j=1 to 4) -->
+
+      <!-- Start -->
+      <!-- image1.1 to image6.4 -->
+      <!-- Replace these if you have different images -->
+
+      <!-- Generate 24 cards -->
+      <!-- You can paste this inside recipe-grid -->
+      <!-- Each card -->
+      <!-- EXAMPLE for all 24: -->
+      <!-- You can update the text or recipe data in script -->
+
+      <!-- You can copy-paste this block 24 times and change the image name and IDs accordingly -->
+      <!-- For brevity, only a few shown here, rest you should follow same pattern -->
+
+      <!-- Example: -->
+      <div class="recipe-card" onclick="showRecipe('1.1')">
+        <img src="image1.1.jpg" alt="Butter Chicken">
+        <h3>Butter Chicken</h3>
+        <button class="like-btn" onclick="likeRecipe(event, 'Butter Chicken')">
+          <i class="fas fa-heart"></i> Like
+        </button>
+      </div>
+
+      <div class="recipe-card" onclick="showRecipe('1.2')">
+        <img src="image1.2.jpg" alt="Fish curry">
+        <h3>Fish curry</h3>
+        <button class="like-btn" onclick="likeRecipe(event, 'Fish curry')">
+          <i class="fas fa-heart"></i> Like
+        </button>
+      </div>
+      <div class="recipe-card" onclick="showRecipe('1.3')">
+        <img src="image1.3.jpg" alt="Biriyani">
+        <h3>Biriyani</h3>
+        <button class="like-btn" onclick="likeRecipe(event, 'Biriyani')">
+          <i class="fas fa-heart"></i> Like
+        </button>
+      </div>
+
+      <div class="recipe-card" onclick="showRecipe('1.4')">
+        <img src="image1.4.jpg" alt="Mutton">
+        <h3>Mutton</h3>
+        <button class="like-btn" onclick="likeRecipe(event, 'Mutton')">
+          <i class="fas fa-heart"></i> Like
+        </button>
+      </div>
+      <div class="recipe-card" onclick="showRecipe('2.1')">
+        <img src="image2.1.jpg" alt="Dosa">
+        <h3>Dosa</h3>
+        <button class="like-btn" onclick="likeRecipe(event, 'Dosa')">
+          <i class="fas fa-heart"></i> Like
+        </button>
+      </div>
+
+      <div class="recipe-card" onclick="showRecipe('2.2')">
+        <img src="image2.2.jpg" alt="Poori">
+        <h3>Poori</h3>
+        <button class="like-btn" onclick="likeRecipe(event, 'Poori')">
+          <i class="fas fa-heart"></i> Like
+        </button>
+      </div>
+      <div class="recipe-card" onclick="showRecipe('2.3')">
+        <img src="image2.3.jpg" alt="Idli">
+        <h3>Idli</h3>
+        <button class="like-btn" onclick="likeRecipe(event, 'Idli')">
+          <i class="fas fa-heart"></i> Like
+        </button>
+      </div>
+
+      <div class="recipe-card" onclick="showRecipe('2.4')">
+        <img src="image2.4.jpg" alt="Chapathi">
+        <h3>Chapathi</h3>
+        <button class="like-btn" onclick="likeRecipe(event, 'Chapathi')">
+          <i class="fas fa-heart"></i> Like
+        </button>
+      </div>
+      <div class="recipe-card" onclick="showRecipe('3.1')">
+        <img src="image3.1.jpg" alt="Mango Pickle">
+        <h3>Mango Pickle</h3>
+        <button class="like-btn" onclick="likeRecipe(event, 'Mango Pickle')">
+          <i class="fas fa-heart"></i> Like
+        </button>
+      </div>
+
+      <div class="recipe-card" onclick="showRecipe('3.2')">
+        <img src="image3.2.jpg" alt="Lemon Pickle">
+        <h3>Lemon Pickle</h3>
+        <button class="like-btn" onclick="likeRecipe(event, 'Lemon Pickle')">
+          <i class="fas fa-heart"></i> Like
+        </button>
+      </div>
+      <div class="recipe-card" onclick="showRecipe('3.3')">
+        <img src="image3.3.jpg" alt="Gongura Pickle">
+        <h3>Gongura Pickle</h3>
+        <button class="like-btn" onclick="likeRecipe(event, 'Gongura Pickle')">
+          <i class="fas fa-heart"></i> Like
+        </button>
+      </div>
+
+      <div class="recipe-card" onclick="showRecipe('3.4')">
+        <img src="image3.4.jpg" alt="Chicken Pickle">
+        <h3>Chicken Pickle</h3>
+        <button class="like-btn" onclick="likeRecipe(event, 'Chicken Pickle')">
+          <i class="fas fa-heart"></i> Like
+        </button>
+      </div>
+      <div class="recipe-card" onclick="showRecipe('4.1')">
+        <img src="image4.1.jpg" alt="Panner curry">
+        <h3>Panner curry</h3>
+        <button class="like-btn" onclick="likeRecipe(event, 'Pannaer curry')">
+          <i class="fas fa-heart"></i> Like
+        </button>
+      </div>
+
+      <div class="recipe-card" onclick="showRecipe('4.2')">
+        <img src="image4.2.jpg" alt="Mushroom Curry">
+        <h3>Mushroom Curry</h3>
+        <button class="like-btn" onclick="likeRecipe(event, 'Mushroom Curry')">
+          <i class="fas fa-heart"></i> Like
+        </button>
+      </div>
+      <div class="recipe-card" onclick="showRecipe('4.3')">
+        <img src="image4.3.jpg" alt="Guthi Vankaya Curry">
+        <h3>Guthi Vankaya Curry</h3>
+        <button class="like-btn" onclick="likeRecipe(event, 'Guthi Vankaya Curry')">
+          <i class="fas fa-heart"></i> Like
+        </button>
+      </div>
+
+      <div class="recipe-card" onclick="showRecipe('4.4')">
+        <img src="image4.4.jpg" alt="Meal Maker Curry">
+        <h3>Meal Maker Curry</h3>
+        <button class="like-btn" onclick="likeRecipe(event, 'Meal Maker Curry')">
+          <i class="fas fa-heart"></i> Like
+        </button>
+      </div>
+      <div class="recipe-card" onclick="showRecipe('5.1')">
+        <img src="image5.1.jpg" alt="Gulab jam">
+        <h3>Gulab jam</h3>
+        <button class="like-btn" onclick="likeRecipe(event, 'Gulab jam')">
+          <i class="fas fa-heart"></i> Like
+        </button>
+      </div>
+
+      <div class="recipe-card" onclick="showRecipe('5.2')">
+        <img src="image5.2.jpg" alt="Rosagulla">
+        <h3>Rosagulla</h3>
+        <button class="like-btn" onclick="likeRecipe(event, 'Rosagulla')">
+          <i class="fas fa-heart"></i> Like
+        </button>
+      </div>
+      <div class="recipe-card" onclick="showRecipe('5.3')">
+        <img src="image5.3.jpg" alt="Semiya payasam">
+        <h3>Semiya payasam</h3>
+        <button class="like-btn" onclick="likeRecipe(event, 'Semiya payasam')">
+          <i class="fas fa-heart"></i> Like
+        </button>
+      </div>
+
+      <div class="recipe-card" onclick="showRecipe('5.4')">
+        <img src="image5.4.jpg" alt="Oliga">
+        <h3>Oliga</h3>
+        <button class="like-btn" onclick="likeRecipe(event, 'Oliga')">
+          <i class="fas fa-heart"></i> Like
+        </button>
+      </div>
+      <div class="recipe-card" onclick="showRecipe('6.1')">
+        <img src="image6.1.jpg" alt="Samosa">
+        <h3>Samosa</h3>
+        <button class="like-btn" onclick="likeRecipe(event, 'Samosa')">
+          <i class="fas fa-heart"></i> Like
+        </button>
+      </div>
+
+      <div class="recipe-card" onclick="showRecipe('6.2')">
+        <img src="image6.2.jpg" alt="Mirchi Bajji">
+        <h3>Mirchi Bajji</h3>
+        <button class="like-btn" onclick="likeRecipe(event, 'Mirchi Bajji')">
+          <i class="fas fa-heart"></i> Like
+        </button>
+      </div>
+      <div class="recipe-card" onclick="showRecipe('6.3')">
+        <img src="image6.3.jpg" alt="Onion Pakoda">
+        <h3>Onion Pakoda</h3>
+        <button class="like-btn" onclick="likeRecipe(event, 'Onion Pakoda')">
+          <i class="fas fa-heart"></i> Like
+        </button>
+      </div>
+
+      <div class="recipe-card" onclick="showRecipe('6.4')">
+        <img src="image6.4.jpg" alt="French Fries">
+        <h3>French Fries</h3>
+        <button class="like-btn" onclick="likeRecipe(event, 'French FriesS')">
+          <i class="fas fa-heart"></i> Like
+        </button>
+      </div>
+
+      <!-- Repeat for image1.3 to image6.6 -->
+      <!-- Total 24 blocks like above, changing 'imageX.Y.jpg' and 'Recipe X.Y' -->
+    </div>
+
+    <!-- Recipe detail -->
+    <!-- Recipe detail -->
+    <div class="recipe-detail" id="recipeDetail">
+      <h2 id="recipeTitle">Recipe Title</h2>
+      <p id="recipeSteps">Steps will be shown here...</p>
+      <button class="btn" onclick="goBack()">Back</button>
+    </div>
+
+
+    <!-- Wishlist -->
+    <div class="wishlist" id="wishlist">
+      <h2>❤️ Wishlist</h2>
+      <ul id="wishlistItems"></ul>
+    </div>
+
+  </section>
+
+  <script>
+    const recipeData = {
+      '1.1': ` <strong>Ingredients:</strong> <br>
+                 - 500g chicken <br>
+                 - 1/2 cup curd <br>
+                 - 2 onions, 2 tomatoes<br>
+                 - Spices (chilli, garam masala, salt)<br><br>
+
+               <strong>Steps:</strong><br>
+                 1. Marinate chicken with curd and spices for 30 minutes.<br>
+                 2. Cook chicken in butter until brown.<br>
+                 3. Add onion-tomato paste, cook well.<br>
+                 4. Add cream, simmer for 5 minutes.<br>
+                 5. Serve hot with naan or rice.`,
+  
+      '1.2': `<strong>Ingredients:</strong><br> - 250g fish<br> - 1 onion, 1 tomato<br> - 1 tsp ginger-garlic paste<br> - Turmeric, chilli powder, salt<br> - Oil and curry leaves<br><br><strong>Steps:</strong><br>1. Heat oil, add onions and curry leaves.<br>2. Add ginger-garlic paste, then chopped tomato.<br>3. Add spices and cook well.<br>4. Add fish and little water, cook for 10-15 mins.<br>5. Serve hot with rice.`,
+      '1.3': `<strong>Ingredients:</strong><br> - 1 cup basmati rice<br> - 200g chicken<br> - 1 onion, 1 tomato<br> - 1 tsp ginger-garlic paste<br> - Spices: biryani masala, salt, chilli<br> - Curd and mint leaves<br><br><strong>Steps:</strong><br>1. Cook rice till 80% done.<br>2. In a pan, fry onion, add ginger-garlic paste.<br>3. Add tomato, spices, curd, and chicken.<br>4. Cook chicken till soft.<br>5. Layer rice and chicken, add mint.<br>6. Cover and cook for 10 mins on low heat.`,
+      '1.4': `<strong>Ingredients:</strong><br> - 250g mutton<br> - 1 onion, 1 tomato<br> - 1 tsp ginger-garlic paste<br> - Spices: salt, chilli, turmeric, garam masala<br> - Oil and water<br><br><strong>Steps:</strong><br>1. Heat oil, fry onion till golden.<br>2. Add ginger-garlic paste, tomato, and spices.<br>3. Add mutton, cook for 5 mins.<br>4. Add water, pressure cook till soft.<br>5. Simmer to thicken gravy and serve.`,
+      '2.1': `<strong>Ingredients:</strong><br> - 1 cup rice<br> - 1/4 cup urad dal<br> - Salt and water<br><br><strong>Steps:</strong><br>1. Soak rice and dal for 4-6 hrs.<br>2. Grind to smooth batter, add salt.<br>3. Ferment overnight.<br>4. Pour batter on hot pan, spread thin.<br>5. Drizzle oil, cook till crisp. Serve hot.`,
+      '2.2': `<strong>Ingredients:</strong><br> - 1 cup wheat flour<br> - Water<br> - Salt<br> - Oil (for frying)<br><br><strong>Steps:</strong><br>1. Mix flour, salt, and water to make a stiff dough.<br>2. Divide and roll into small circles.<br>3. Heat oil and deep fry till golden and puffed.<br>4. Serve hot with curry.`,
+      '2.3': `<strong>Ingredients:</strong><br> - 1 cup rice<br> - 1/4 cup urad dal<br> - Water<br> - Salt<br><br><strong>Steps:</strong><br>1. Soak rice and dal separately for 4–6 hours.<br>2. Grind them to a smooth batter and mix.<br>3. Ferment overnight.<br>4. Add salt, pour into idli moulds.<br>5. Steam for 10–15 mins.<br>6. Serve hot with chutney or sambar.`,
+      '2.4': `<strong>Ingredients:</strong><br> - 1 cup wheat flour<br> - Water<br> - Salt (optional)<br><br><strong>Steps:</strong><br>1. Mix flour, salt, and water to make a soft dough.<br>2. Rest for 15–20 mins.<br>3. Roll into flat circles.<br>4. Cook on hot tawa till golden on both sides.<br>5. Serve hot with curry or chutney.`,
+      '3.1': `<strong>Ingredients:</strong><br> - 1 cup raw mango pieces<br> - 1 tbsp red chili powder<br> - 1/2 tbsp salt<br> - 1/4 tbsp turmeric<br> - 2 tbsp mustard oil (or any oil)<br> - 1/2 tbsp mustard seeds (optional)<br><br><strong>Steps:</strong><br>1. Mix mango pieces with salt, turmeric, and chili powder.<br>2. Heat oil and let it cool.<br>3. Add mustard seeds to oil (optional), pour over mango mix.<br>4. Store in a clean jar.<br>5. Let it sit for 2–3 days before eating.`,
+      '3.2': `<strong>Ingredients:</strong><br> - 4 lemons (cut into pieces)<br> - 1 tbsp red chili powder<br> - 1/2 tbsp salt<br> - 1/4 tbsp turmeric<br> - 1/2 tsp fenugreek seeds (optional)<br> - 1 tbsp oil<br><br><strong>Steps:</strong><br>1. Mix lemon pieces with salt, turmeric, and chili powder.<br>2. Dry roast fenugreek seeds (optional), crush and add.<br>3. Heat oil, cool it, and pour into the mix.<br>4. Store in a clean jar.<br>5. Let it sit for 4–5 days to soften and absorb flavors.`,
+      '3.3': `<strong>Ingredients:</strong><br> - 2 cups gongura leaves (washed and dried)<br> - 1 tbsp red chili powder<br> - 1/2 tbsp salt<br> - 1/4 tbsp turmeric<br> - 1 tbsp mustard seeds<br> - 1/2 tsp fenugreek seeds<br> - 2–3 garlic cloves (optional)<br> - 2 tbsp oil<br><br><strong>Steps:</strong><br>1. Dry roast mustard and fenugreek seeds, grind coarsely.<br>2. Fry gongura leaves until soft and moisture-free.<br>3. Let cool, then grind to a coarse paste.<br>4. Mix with chili powder, salt, turmeric, and ground spices.<br>5. Heat oil, add garlic (optional), then mix into the paste.<br>6. Store in a clean jar once cooled.`,
+      '3.4': `<strong>Ingredients:</strong><br> - 500g chicken (cooked and shredded)<br> - 2 tbsp red chili powder<br> - 1 tbsp mustard seeds (coarsely ground)<br> - 1 tsp turmeric powder<br> - 1 tbsp salt (adjust to taste)<br> - 4 tbsp oil<br> - 2 tbsp lemon juice or vinegar<br> - 1 tsp fenugreek seeds (optional)<br><br><strong>Steps:</strong><br>1. Cook chicken until fully done and dry.<br>2. Heat oil, add mustard and fenugreek seeds; sauté briefly.<br>3. Add chicken, chili powder, turmeric, and salt; mix well.<br>4. Cook on low heat for 5 minutes to blend spices.<br>5. Turn off heat, add lemon juice or vinegar; mix.<br>6. Cool and store in a clean jar.`,
+      '4.1': `<strong>Ingredients:</strong><br> - 200g paneer (cubed)<br> - 1 onion (chopped)<br> - 1 tomato (chopped)<br> - 1 tsp ginger-garlic paste<br> - 1/2 tsp turmeric<br> - 1 tsp red chili powder<br> - 1/2 tsp garam masala<br> - Salt to taste<br> - 2 tbsp oil<br> - 1/2 cup water<br><br><strong>Steps:</strong><br>1. Heat oil in a pan and sauté onions until golden.<br>2. Add ginger-garlic paste and sauté for a minute.<br>3. Add tomatoes, cook until soft.<br>4. Add turmeric, chili powder, salt, and garam masala.<br>5. Add water and bring to a boil.<br>6. Add paneer cubes, simmer for 5–7 minutes.<br>7. Serve hot with rice or roti.`,
+      '4.2': `<strong>Ingredients:</strong><br> - 200g mushrooms (sliced)<br> - 1 onion (chopped)<br> - 1 tomato (chopped)<br> - 1 tsp ginger-garlic paste<br> - 1/2 tsp turmeric<br> - 1 tsp red chili powder<br> - 1/2 tsp garam masala<br> - Salt to taste<br> - 2 tbsp oil<br> - 1/2 cup water<br><br><strong>Steps:</strong><br>1. Heat oil in a pan and sauté onions till golden.<br>2. Add ginger-garlic paste, sauté for a minute.<br>3. Add chopped tomatoes, cook until soft.<br>4. Mix in turmeric, chili powder, garam masala, and salt.<br>5. Add mushrooms and stir well.<br>6. Add water, cover and cook for 7–10 minutes.<br>7. Serve hot with rice or roti.`,
+      '4.3': `<strong>Ingredients:</strong><br> - 6 small brinjals (eggplants)<br> - 2 tbsp peanuts<br> - 1 tbsp sesame seeds<br> - 1 tbsp grated coconut (dry or fresh)<br> - 1 tsp red chili powder<br> - 1/2 tsp turmeric<br> - 1 tsp tamarind paste<br> - Salt to taste<br> - 3 tbsp oil<br><br><strong>Steps:</strong><br>1. Dry roast peanuts, sesame seeds, and coconut. Cool and grind to a coarse powder.<br>2. Mix in red chili powder, turmeric, salt, and tamarind paste to make stuffing.<br>3. Slit brinjals in a cross without cutting fully. Stuff them with the mixture.<br>4. Heat oil in a pan and place the stuffed brinjals gently.<br>5. Cover and cook on low flame, turning occasionally, until soft and cooked.<br>6. Serve hot with rice or roti.`,
+      '4.4': `<strong>Ingredients:</strong><br> - 1 cup soya chunks (meal maker)<br> - 1 onion (chopped)<br> - 1 tomato (chopped)<br> - 1 tsp ginger garlic paste<br> - 1/2 tsp turmeric<br> - 1 tsp red chili powder<br> - 1 tsp garam masala<br> - Salt to taste<br> - 2 tbsp oil<br><br><strong>Steps:</strong><br>1. Boil soya chunks in water for 5 minutes, squeeze and keep aside.<br>2. Heat oil, sauté onions until golden.<br>3. Add ginger garlic paste and cook for a minute.<br>4. Add tomatoes, turmeric, chili powder, salt, and cook till soft.<br>5. Add soya chunks and garam masala, mix well.<br>6. Cook for 5–7 mins on low flame. Add water if needed for gravy.<br>7. Serve hot with rice or chapati.`,
+      '5.1': `<strong>Ingredients:</strong><br> - 1 cup milk powder<br> - 1/4 cup all-purpose flour (maida)<br> - 1/4 tsp baking soda<br> - 2 tbsp ghee<br> - 1/4 cup milk (adjust as needed)<br> - Oil or ghee for frying<br><br><strong>Sugar Syrup:</strong><br> - 1 cup sugar<br> - 1 cup water<br> - 2 cardamoms<br> - Few drops of rose water (optional)<br><br><strong>Steps:</strong><br>1. Mix milk powder, flour, baking soda, and ghee.<br>2. Add milk gradually to form a soft dough.<br>3. Make small smooth balls.<br>4. Fry in medium-hot oil until golden brown.<br>5. Boil sugar, water, and cardamom to make syrup.<br>6. Soak fried balls in warm syrup for 1–2 hours.<br>7. Serve warm or chilled.`,
+      '5.2': `<strong>Ingredients:</strong><br> - 1 liter full cream milk<br> - 2 tbsp lemon juice (mixed with 2 tbsp water)<br> - 1 cup sugar<br> - 4 cups water<br> - 2 cardamoms (optional)<br><br><strong>Steps:</strong><br>1. Boil milk, add lemon juice to curdle it.<br>2. Strain using a cloth and wash with water.<br>3. Squeeze excess water and knead the chenna (paneer) for 5–7 mins.<br>4. Make small smooth balls.<br>5. Boil water, sugar, and cardamom in a pot.<br>6. Add balls to syrup and cook covered for 15–20 mins on medium heat.<br>7. Let them cool in syrup and serve chilled.`,
+      '5.3': `<strong>Ingredients:</strong><br> - 1/2 cup vermicelli (semiya)<br> - 4 cups milk<br> - 1/2 cup sugar<br> - 2 tbsp ghee<br> - 5-6 cashews<br> - 5-6 raisins<br> - 1/4 tsp cardamom powder<br><br><strong>Steps:</strong><br>1. Heat ghee in a pan, fry cashews and raisins, keep aside.<br>2. In the same pan, roast vermicelli until golden.<br>3. Add milk and boil until semiya softens.<br>4. Add sugar and cardamom powder, stir well.<br>5. Simmer for 5–10 minutes.<br>6. Garnish with fried cashews and raisins. Serve warm or chilled.`,
+      '5.4': `<strong>Ingredients:</strong><br> - 1 cup chana dal (split Bengal gram)<br> - 3/4 cup jaggery<br> - 1/2 tsp cardamom powder<br> - 1 cup all-purpose flour (maida)<br> - 2 tbsp oil<br> - Water (as needed)<br> - Ghee (for roasting)<br><br><strong>Steps:</strong><br>1. Cook chana dal till soft and drain water.<br>2. Mash dal and mix with jaggery, cook till thick.<br>3. Add cardamom powder, let cool, make small balls (puran).<br>4. Make soft dough with flour, oil, and water, rest for 30 mins.<br>5. Flatten dough ball, place puran ball inside, seal and roll gently.<br>6. Roast on tawa with ghee until golden on both sides.<br>7. Serve warm.`,
+      '6.1': `<strong>Ingredients:</strong><br> - 1 cup all-purpose flour (maida)<br> - 2 tbsp oil or ghee<br> - 2–3 potatoes (boiled and mashed)<br> - 1/2 tsp cumin seeds<br> - 1/2 tsp garam masala<br> - 1/2 tsp chili powder<br> - Salt to taste<br> - Oil (for frying)<br><br><strong>Steps:</strong><br>1. Mix flour, salt, oil; add water to make stiff dough. Rest 20 mins.<br>2. Heat oil, add cumin, mashed potato, spices, and salt. Mix well.<br>3. Roll dough, cut into halves, form cones.<br>4. Fill cones with potato mix, seal edges with water.<br>5. Deep fry in medium hot oil till golden and crisp.<br>6. Serve hot with chutney.`,
+      '6.2': `<strong>Ingredients:</strong><br> - 6 green chilies (big, less spicy variety)<br> - 1 cup besan (gram flour)<br> - 1/4 tsp red chili powder<br> - 1/4 tsp turmeric<br> - Salt to taste<br> - Water as needed<br> - Oil for deep frying<br><br><strong>Steps:</strong><br>1. Slit green chilies and remove seeds (optional).<br>2. Mix besan, salt, chili powder, turmeric with water to make a thick batter.<br>3. Dip each chili in batter and coat well.<br>4. Deep fry in hot oil until golden and crispy.<br>5. Serve hot with chutney or sauce.`,
+      '6.3': `<strong>Ingredients:</strong><br> - 2 cups sliced onions<br> - 1 cup besan (gram flour)<br> - 1/4 tsp red chili powder<br> - 1/4 tsp turmeric powder<br> - 1/2 tsp carom seeds (ajwain)<br> - Salt to taste<br> - Water as needed<br> - Oil for deep frying<br><br><strong>Steps:</strong><br>1. Mix besan, chili powder, turmeric, ajwain, salt in a bowl.<br>2. Add onions and mix well.<br>3. Add water little by little to make a thick batter.<br>4. Heat oil in a deep pan.<br>5. Drop spoonfuls of batter into hot oil.<br>6. Fry until golden brown and crispy.<br>7. Drain and serve hot with chutney or sauce.`,
+      '6.4': `<strong>Ingredients:</strong><br> - 3 large potatoes<br> - Oil for frying<br> - Salt to taste<br><br><strong>Steps:</strong><br>1. Peel and cut potatoes into thin strips.<br>2. Soak in water for 30 minutes, then drain and dry.<br>3. Heat oil in a deep pan.<br>4. Fry potatoes in batches until golden and crisp.<br>5. Remove and drain on paper towels.<br>6. Sprinkle salt and serve hot.`,
+      '6.5': 'Toast, Butter, Eat',
+      '6.6': 'Roll into wraps'
+    };
+
+    function showRecipe(id) {
+      document.getElementById('recipeGrid').style.display = 'none';
+      document.getElementById('recipeDetail').style.display = 'block';
+      document.getElementById('recipeTitle').innerText = `Recipe ${id}`;
+      document.getElementById('recipeSteps').innerHTML = recipeData[id] || 'Recipe coming soon...';
+    }
+
+    function goBack() {
+      document.getElementById('recipeDetail').style.display = 'none';
+      document.getElementById('recipeGrid').style.display = 'grid';
+    }
+
+    function likeRecipe(event, recipeName) {
+      event.stopPropagation();
+      const list = document.getElementById('wishlistItems');
+      const item = document.createElement('li');
+      item.innerText = recipeName;
+      list.appendChild(item);
+    }
+  </script>
+  <section class="Review" id="Revie">
+  <h1 class="heading">Customer's <span>Review</span></h1>
+  <div class="box-container">
+    <div class="box">
+      <div class="stars">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+      </div>
+      <p>Hear what our food lovers say! Share your experience and let others know how our recipes worked for you.</p>
+      <div class="user">
+        <img src="Logo.png" alt="">
+        <div class="user-info">
+          <h3>sainikitha</h3>
+          <span>happy Customer</span>
+        </div>
+      </div>
+      <span class="fas fa-quote-right"></span>
+    </div>
+
+    <div class="box">
+      <div class="stars">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+      </div>
+      <p>Hear what our food lovers say! Share your experience and let others know how our recipes worked for you.</p>
+      <div class="user">
+        <img src="Logo.png" alt="">
+        <div class="user-info">
+          <h3>sainikitha</h3>
+          <span>happy Customer</span>
+        </div>
+      </div>
+      <span class="fas fa-quote-right"></span>
+    </div>
+
+    <div class="box">
+      <div class="stars">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+      </div>
+      <p>Hear what our food lovers say! Share your experience and let others know how our recipes worked for you.</p>
+      <div class="user">
+        <img src="Logo.png" alt="">
+        <div class="user-info">
+          <h3>sainikitha</h3>
+          <span>happy Customer</span>
+        </div>
+      </div>
+      <span class="fas fa-quote-right"></span>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
