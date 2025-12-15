@@ -9,6 +9,25 @@
 
 
 *{
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.container {
+  width: 100%;
+  padding: 10px;
+}
+{
     margin: 0; padding: 0;
     box-sizing: border-box;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
@@ -337,6 +356,16 @@ body {
   font-size: 1.5rem;
   color: #999;
 }
+@media (max-width: 768px) {
+  h1 {
+    font-size: 22px;
+  }
+
+  p {
+    font-size: 16px;
+  }
+}
+
 
 
 
@@ -389,3 +418,4 @@ body {
       display: block;
    }
  }
+
