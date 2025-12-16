@@ -27,7 +27,7 @@ img {
   width: 100%;
   padding: 10px;
 }
-{
+*{
     margin: 0; padding: 0;
     box-sizing: border-box;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
@@ -211,7 +211,7 @@ body {
 
 .recipe-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 2rem;
 }
 
@@ -393,7 +393,7 @@ body {
 
  @media(max-width:991px){
    html{
-      font-size:2rem;
+      font-size:55%;
    }
    header{
       padding: 2rem;
@@ -404,12 +404,18 @@ body {
       display: block;
    }
    header .navbar{
-      position: absolute;
-      top: 100%; left: 0; right: 0;
-      background: #fff;
-      border-top: .1rem solid rgba(0, 0, .1);
-      clip-path: polygon(0 0,100% 0, 100% 0,0 0);
-   }
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: #fff;
+  display: none;
+  flex-direction: column;
+}
+
+#toggler:checked ~ .navbar{
+  display: flex;
+}
    header .navbar a{
       margin: 1.5rem;
       padding: 1.5rem;
@@ -418,4 +424,23 @@ body {
       display: block;
    }
  }
+ @media(max-width:768px){
+  .Home{
+    text-align: center;
+    padding-top: 8rem;
+  }
+
+  .Home .content h3{
+    font-size: 3.5rem;
+  }
+
+  .Home .content span{
+    font-size: 2rem;
+  }
+
+  .Home .content p{
+    font-size: 1.4rem;
+  }
+}
+
 
